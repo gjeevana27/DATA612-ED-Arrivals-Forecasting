@@ -39,7 +39,7 @@ Both deep models beat every baseline, but only by a small margin over the hour x
 **Option B: your own machine (Linux or macOS, Python 3.10 to 3.13).**
 
 ```bash
-git clone https://github.com/REPLACE-WITH-YOUR-USERNAME/DATA612-ED-Arrivals-Forecasting.git
+git clone https://github.com/gjeevana27/DATA612-ED-Arrivals-Forecasting.git
 cd DATA612-ED-Arrivals-Forecasting
 python3 -m venv .venv
 source .venv/bin/activate
@@ -76,7 +76,7 @@ bash reproduce.sh --quick
 **In Colab**, run these in a new notebook cell (GPU runtime):
 
 ```
-!git clone https://github.com/REPLACE-WITH-YOUR-USERNAME/DATA612-ED-Arrivals-Forecasting.git
+!git clone https://github.com/gjeevana27/DATA612-ED-Arrivals-Forecasting.git
 %cd DATA612-ED-Arrivals-Forecasting
 !pip install -q pyreadr
 !python run_pipeline.py
