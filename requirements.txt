@@ -1,0 +1,10 @@
+# Tested with Python 3.11 (Google Colab) and Python 3.13 (Linux).
+# Our reported numbers come from Colab with TensorFlow 2.21 on a GPU.
+tensorflow>=2.16,<2.23
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+pyreadr>=0.5
+nbconvert>=7.0
+nbclient>=0.10
+ipykernel>=6.0

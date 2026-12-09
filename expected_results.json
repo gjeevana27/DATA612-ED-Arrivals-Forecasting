@@ -1,0 +1,21 @@
+{
+  "_note": "Test-set numbers reported in our final report and slides (patients per hour). Deep models are the mean over seeds 0, 1, 2. Source: our full Colab GPU run, results/test_headline_table.csv.",
+  "baselines_test": {
+    "Seasonal-naive daily (t-24)":   {"MAE": 2.870, "RMSE": 3.747, "MAE busy": 4.855, "MAE holiday": 2.854},
+    "Seasonal-naive weekly (t-168)": {"MAE": 2.780, "RMSE": 3.633, "MAE busy": 4.506, "MAE holiday": 2.938},
+    "Linear L=24 (history)":         {"MAE": 2.209, "RMSE": 2.831, "MAE busy": 4.567, "MAE holiday": 2.306},
+    "Linear L=72 (history)":         {"MAE": 2.146, "RMSE": 2.762, "MAE busy": 4.433, "MAE holiday": 2.174},
+    "Linear L=168 (history)":        {"MAE": 2.096, "RMSE": 2.702, "MAE busy": 4.302, "MAE holiday": 2.170},
+    "Linear L=168 (all covariates)": {"MAE": 2.081, "RMSE": 2.688, "MAE busy": 4.246, "MAE holiday": 2.035},
+    "Hour x weekday mean":           {"MAE": 2.049, "RMSE": 2.653, "MAE busy": 4.314, "MAE holiday": 2.326}
+  },
+  "deep_test_per_seed_mean": {
+    "lstm":        {"MAE": 2.039, "RMSE": 2.637, "MAE busy": 4.168, "MAE holiday": 2.161},
+    "transformer": {"MAE": 2.047, "RMSE": 2.647, "MAE busy": 4.164, "MAE holiday": 2.232}
+  },
+  "tolerance": {
+    "baselines": 0.001,
+    "deep_MAE_RMSE": 0.015,
+    "deep_subgroups": 0.10
+  }
+}
